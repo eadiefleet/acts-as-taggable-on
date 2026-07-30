@@ -127,11 +127,11 @@ module ActsAsTaggableOn
       end
 
       def as_8bit_ascii(string)
-        string.to_s.mb_chars
+        string.to_s
       end
 
       def unicode_downcase(string)
-        as_8bit_ascii(string).downcase
+        string.to_s.downcase
       end
 
       def sanitize_sql_for_named_any(tag)
